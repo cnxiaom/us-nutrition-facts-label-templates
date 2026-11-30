@@ -1,0 +1,85 @@
+{
+  "regulation": "21 CFR 101.9 (U.S. Nutrition Labeling of Food) & 21 CFR 101.4(a)(1)",
+  "ecfr_checked_as_of": "2026-10-01",
+  "official_sources": {
+    "ecfr_101_9": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9",
+    "fda_food_allergies": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies"
+  },
+  "maintainer": "https://labelwhisk.com/",
+  "disclaimer": "Reference dataset for formatting and calculation only. Not laboratory analysis, legal advice, or a guarantee of regulatory compliance.",
+  "daily_values_adults_and_children_4plus": {
+    "total_fat_g": 78,
+    "saturated_fat_g": 20,
+    "cholesterol_mg": 300,
+    "sodium_mg": 2300,
+    "total_carbohydrate_g": 275,
+    "dietary_fiber_g": 28,
+    "added_sugars_g": 50,
+    "protein_g": 50,
+    "vitamin_d_mcg": 20,
+    "calcium_mg": 1300,
+    "iron_mg": 18,
+    "potassium_mg": 4700
+  },
+  "rounding_rules": {
+    "calories": {
+      "citation": "21 CFR 101.9(c)(1)",
+      "lt_5": 0,
+      "lte_50_increment": 5,
+      "gt_50_increment": 10
+    },
+    "fat_total_saturated_trans_g": {
+      "citation": "21 CFR 101.9(c)(2)",
+      "lt_0_5": 0,
+      "lt_5_increment": 0.5,
+      "gte_5_increment": 1
+    },
+    "cholesterol_mg": {
+      "citation": "21 CFR 101.9(c)(3)",
+      "lt_2": 0,
+      "lt_5_declaration": "<5mg",
+      "gte_5_increment": 5
+    },
+    "sodium_mg": {
+      "citation": "21 CFR 101.9(c)(4)",
+      "lt_5": 0,
+      "lte_140_increment": 5,
+      "gt_140_increment": 10
+    },
+    "carb_fiber_sugars_protein_g": {
+      "citation": "21 CFR 101.9(c)(6)-(7)",
+      "lt_0_5": 0,
+      "lt_1_declaration": "<1g",
+      "gte_1_increment": 1
+    },
+    "percent_dv_drv": {
+      "citation": "21 CFR 101.9(d)(7)(ii)",
+      "increment_percent": 1
+    },
+    "percent_dv_vitamins_minerals": {
+      "citation": "21 CFR 101.9(c)(8)(iii)",
+      "lt_2": 0,
+      "lte_10_increment": 2,
+      "lte_50_increment": 5,
+      "gt_50_increment": 10
+    },
+    "vitamin_mineral_quantitative_increments": {
+      "citation": "21 CFR 101.9(c)(8)(iii) & FDA Guidance (Nov 2018, rev. Dec 2019)",
+      "vitamin_d_mcg": 0.1,
+      "calcium_mg": 10,
+      "iron_mg": 0.1,
+      "potassium_mg": 10
+    }
+  },
+  "major_food_allergens": [
+    "Milk",
+    "Egg",
+    "Fish",
+    "Crustacean Shellfish",
+    "Tree Nuts",
+    "Wheat",
+    "Peanuts",
+    "Soy",
+    "Sesame"
+  ]
+}

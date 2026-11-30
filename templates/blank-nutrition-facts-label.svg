@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180pt" height="276.746pt" viewBox="0 0 180 276.746" role="img" aria-label="Nutrition Facts">
+<rect x="0" y="0" width="180" height="276.746" fill="#fff"/>
+<rect x="0.25" y="0.25" width="179.5" height="276.246" fill="none" stroke="#000" stroke-width="0.5"/>
+<g fill="#000" font-family="Helvetica, Arial, 'Liberation Sans', 'Nimbus Sans', sans-serif">
+<text x="3.5" y="20.369" font-size="24.519" font-weight="700">Nutrition Facts</text>
+<rect x="3.5" y="22.369" width="173" height="0.25"/>
+<text x="3.5" y="30.499" font-size="10">____ servings per container</text>
+<text x="3.5" y="40.498" font-size="10" font-weight="700">Serving size</text>
+<text x="83.092" y="40.498" font-size="10" font-weight="700">__________ (____g)</text>
+<rect x="3.5" y="43.617" width="173" height="7"/>
+<text x="3.5" y="56.245" font-size="6" font-weight="700">Amount per serving</text>
+<text x="3.5" y="71.881" font-size="16" font-weight="700">Calories</text>
+<text x="127.559" y="71.881" font-size="22" font-weight="700">____</text>
+<rect x="3.5" y="73.381" width="173" height="3"/>
+<text x="135.147" y="82.009" font-size="6" font-weight="700">% Daily Value*</text>
+<rect x="3.5" y="83.509" width="173" height="0.25"/>
+<text x="3.5" y="91.263" font-size="8" font-weight="700">Total Fat</text>
+<text x="39.055" y="91.263" font-size="8">____g</text>
+<text x="156.039" y="91.263" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="94.958" width="173" height="0.25"/>
+<text x="11.5" y="102.712" font-size="8">Saturated Fat</text>
+<text x="62.195" y="102.712" font-size="8">____g</text>
+<text x="156.039" y="102.712" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="106.407" width="173" height="0.25"/>
+<text x="11.5" y="114.161" font-size="8" font-style="italic">Trans</text>
+<text x="34.172" y="114.161" font-size="8">Fat</text>
+<text x="47.953" y="114.161" font-size="8">____g</text>
+<rect x="3.5" y="117.856" width="173" height="0.25"/>
+<text x="3.5" y="125.61" font-size="8" font-weight="700">Cholesterol</text>
+<text x="49.73" y="125.61" font-size="8">____mg</text>
+<text x="156.039" y="125.61" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="129.305" width="173" height="0.25"/>
+<text x="3.5" y="137.059" font-size="8" font-weight="700">Sodium</text>
+<text x="35.055" y="137.059" font-size="8">____mg</text>
+<text x="156.039" y="137.059" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="140.755" width="173" height="0.25"/>
+<text x="3.5" y="148.509" font-size="8" font-weight="700">Total Carbohydrate</text>
+<text x="79.066" y="148.509" font-size="8">____g</text>
+<text x="156.039" y="148.509" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="152.204" width="173" height="0.25"/>
+<text x="11.5" y="159.958" font-size="8">Dietary Fiber</text>
+<text x="59.512" y="159.958" font-size="8">____g</text>
+<text x="156.039" y="159.958" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="163.653" width="173" height="0.25"/>
+<text x="11.5" y="171.407" font-size="8">Total Sugars</text>
+<text x="59.078" y="171.407" font-size="8">____g</text>
+<rect x="19.5" y="175.102" width="157" height="0.25"/>
+<text x="19.5" y="182.856" font-size="8">Includes ____g Added Sugars</text>
+<text x="156.039" y="182.856" font-size="8" font-weight="700">___%</text>
+<rect x="3.5" y="186.552" width="173" height="0.25"/>
+<text x="3.5" y="194.305" font-size="8" font-weight="700">Protein</text>
+<text x="33.281" y="194.305" font-size="8">____g</text>
+<rect x="3.5" y="198.001" width="173" height="7"/>
+<text x="3.5" y="212.505" font-size="8">Vitamin D</text>
+<text x="40.398" y="212.505" font-size="8">____mcg</text>
+<text x="156.039" y="212.505" font-size="8">___%</text>
+<rect x="3.5" y="216.2" width="173" height="0.25"/>
+<text x="3.5" y="223.954" font-size="8">Calcium</text>
+<text x="34.617" y="223.954" font-size="8">____mg</text>
+<text x="156.039" y="223.954" font-size="8">___%</text>
+<rect x="3.5" y="227.649" width="173" height="0.25"/>
+<text x="3.5" y="235.403" font-size="8">Iron</text>
+<text x="19.508" y="235.403" font-size="8">____mg</text>
+<text x="156.039" y="235.403" font-size="8">___%</text>
+<rect x="3.5" y="239.098" width="173" height="0.25"/>
+<text x="3.5" y="246.852" font-size="8">Potassium</text>
+<text x="43.07" y="246.852" font-size="8">____mg</text>
+<text x="156.039" y="246.852" font-size="8">___%</text>
+<rect x="3.5" y="250.548" width="173" height="3"/>
+<text x="3.5" y="259.176" font-size="6">*</text>
+<text x="7.502" y="259.176" font-size="6">The % Daily Value (DV) tells you how much a nutrient in a</text>
+<text x="7.502" y="265.575" font-size="6">serving of food contributes to a daily diet. 2,000 calories a day</text>
+<text x="7.502" y="271.974" font-size="6">is used for general nutrition advice.</text>
+</g>
+</svg>
